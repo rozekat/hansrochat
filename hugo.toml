@@ -1,0 +1,4 @@
+baseURL = 'https://hansrochat.nl'
+locale = 'en-us'
+title = 'Hans Rocaht'
+theme = 'hro'
