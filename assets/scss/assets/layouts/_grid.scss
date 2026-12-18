@@ -1,0 +1,186 @@
+#grid {
+
+	align-items: center;
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-rows: 1fr;
+	grid-template-areas: "main";
+	height: 100vh;
+	justify-items: center;
+
+}
+
+#main {
+	
+	align-items: inherit;
+	display: grid;
+	grid-area: main;
+	grid-template-columns: 1fr;
+	grid-template-rows: auto auto;
+	grid-template-areas: 
+		"logo"
+		"content";
+	justify-items: inherit;
+	max-width: $nullbeta-container-width;
+
+}
+
+
+#logo {
+
+	@include nullbeta-border-radius( 50% );
+	background-color: black;
+	border: 1rem solid black;
+	align-self: center;
+	display: block;
+	grid-area: logo;
+	opacity: .65;
+
+	&:hover {
+
+		opacity: 1;
+
+	}
+
+	img {
+
+		@include nullbeta-border-radius( 50% );
+		max-width: 125px;
+		height: 125px; //auto;
+		opacity: .65;
+
+	}
+
+	&:hover {
+
+		img {
+
+			opacity: 1;
+
+		}
+
+	}
+
+}
+
+#content {
+
+	@include nullbeta-border-radius( .5rem );
+
+	background-color: rgba( white, .65 );
+	color: black;
+	grid-area: "content";
+	margin: 2rem 0;
+	margin-bottom: $double-whitespace;
+	padding: 2rem;
+
+	h1 {
+
+		font-family: $nullbeta-header-special;
+		font-size: 4rem;
+		margin: 0;
+		text-align: center;
+
+	}
+
+	p {
+
+		font-size: 1.25rem;
+		text-align: left;
+
+		a {
+
+			color: black;
+
+			&:hover {
+
+				color: $pink;
+
+			}
+
+		}
+
+		&.quote {
+
+			@include nullbeta-border-radius( .5rem );
+
+			background-color: $pink;
+			color: white;
+			padding: $double-whitespace;
+
+			span {
+
+				display: block;
+				margin-top: $double-whitespace;
+
+			}
+
+		}
+
+	}
+
+	ul {
+
+		font-size: 1.25rem;
+
+
+	}
+
+	@media #{$screen-xsm} {
+
+		margin: 2rem;
+
+		h1 {
+
+			font-size: 3rem;
+
+		}
+
+		p {
+
+			line-height: 150%;
+
+		}
+
+		h1, 
+		p {
+
+			text-align: left;
+
+		}
+
+	}
+
+}
+
+#mnu-footer {
+
+	margin: 0;
+
+	li {
+
+		display: inline-block;
+
+		a {
+
+			@include nullbeta-text-shadow( white, 1 );
+			display: block;
+			font-size: 1.25rem;
+			font-weight: 800;
+			margin: 0 $half-whitespace;
+			padding: $half-whitespace;
+			text-decoration: none;
+
+			&:hover {
+
+				@include nullbeta-text-shadow( $pink, 1 );
+				color: white;
+
+
+			}
+
+		}
+
+	}
+
+}

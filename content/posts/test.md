@@ -1,10 +1,13 @@
 +++
-date = '2026-12-17T08:24:15+01:00'
+date = '2026-12-17T19:45:52+01:00'
 draft = true
 title = 'Test'
+menus = ['main','footer']
 +++
 
-# testing
-dit is een eerste test om te zien wat Hugo doet.
+# Test post
 
-bezoek de [rozekat](https://rozekat.nl) website
+bla bla bla dit is een test post.
+
+## kop h2
+Nog wat tekst om te zien wat er gebeurt.

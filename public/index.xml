@@ -1,45 +1,38 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Home on Hans Rocaht</title>
+		<title>hansrochat</title>
 		<link>http://localhost:1313/</link>
-		<description>Recent content in Home on Hans Rocaht</description>
+		<description>Recent content on hansrochat</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
 		
 		
 		
 		
-			<lastBuildDate>Thu, 17 Dec 2026 08:24:15 +0100</lastBuildDate>
+			<lastBuildDate>Fri, 18 Dec 2026 10:32:33 +0100</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Hoi</title>
+				<link>http://localhost:1313/posts/hoi/</link>
+				<pubDate>Fri, 18 Dec 2026 10:32:33 +0100</pubDate>
+				<guid>http://localhost:1313/posts/hoi/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Test</title>
 				<link>http://localhost:1313/posts/test/</link>
-				<pubDate>Thu, 17 Dec 2026 08:24:15 +0100</pubDate>
+				<pubDate>Thu, 17 Dec 2026 19:45:52 +0100</pubDate>
 				<guid>http://localhost:1313/posts/test/</guid>
-				<description>&lt;h1 id=&#34;testing&#34;&gt;testing&lt;/h1&gt;&#xA;&lt;p&gt;dit is een eerste test om te zien wat Hugo doet.&lt;/p&gt;&#xA;&lt;p&gt;bezoek de &lt;a href=&#34;https://rozekat.nl&#34;&gt;rozekat&lt;/a&gt; website&lt;/p&gt;</description>
+				<description>&lt;h1 id=&#34;test-post&#34;&gt;Test post&lt;/h1&gt;&#xA;&lt;p&gt;bla bla bla dit is een test post.&lt;/p&gt;&#xA;&lt;h2 id=&#34;kop-h2&#34;&gt;kop h2&lt;/h2&gt;&#xA;&lt;p&gt;Nog wat tekst om te zien wat er gebeurt.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Post 3</title>
-				<link>http://localhost:1313/posts/post-3/</link>
-				<pubDate>Wed, 15 Mar 2023 11:00:00 -0700</pubDate>
-				<guid>http://localhost:1313/posts/post-3/</guid>
-				<description>&lt;p&gt;Occaecat aliqua consequat laborum ut ex aute aliqua culpa quis irure esse magna dolore quis. Proident fugiat labore eu laboris officia Lorem enim. Ipsum occaecat cillum ut tempor id sint aliqua incididunt nisi incididunt reprehenderit. Voluptate ad minim sint est aute aliquip esse occaecat tempor officia qui sunt. Aute ex ipsum id ut in est velit est laborum incididunt. Aliqua qui id do esse sunt eiusmod id deserunt eu nostrud aute sit ipsum. Deserunt esse cillum Lorem non magna adipisicing mollit amet consequat.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Post 2</title>
-				<link>http://localhost:1313/posts/post-2/</link>
-				<pubDate>Wed, 15 Feb 2023 10:00:00 -0700</pubDate>
-				<guid>http://localhost:1313/posts/post-2/</guid>
-				<description>&lt;p&gt;Anim eiusmod irure incididunt sint cupidatat. Incididunt irure irure irure nisi ipsum do ut quis fugiat consectetur proident cupidatat incididunt cillum. Dolore voluptate occaecat qui mollit laborum ullamco et. Ipsum laboris officia anim laboris culpa eiusmod ex magna ex cupidatat anim ipsum aute. Mollit aliquip occaecat qui sunt velit ut cupidatat reprehenderit enim sunt laborum. Velit veniam in officia nulla adipisicing ut duis officia.&lt;/p&gt;&#xA;&lt;p&gt;Exercitation voluptate irure in irure tempor mollit Lorem nostrud ad officia. Velit id fugiat occaecat do tempor. Sit officia Lorem aliquip eu deserunt consectetur. Aute proident deserunt in nulla aliquip dolore ipsum Lorem ut cupidatat consectetur sit sint laborum. Esse cupidatat sit sint sunt tempor exercitation deserunt. Labore dolor duis laborum est do nisi ut veniam dolor et nostrud nostrud.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Post 1</title>
-				<link>http://localhost:1313/posts/post-1/</link>
-				<pubDate>Sun, 15 Jan 2023 09:00:00 -0700</pubDate>
-				<guid>http://localhost:1313/posts/post-1/</guid>
-				<description>&lt;p&gt;Tempor proident minim aliquip reprehenderit dolor et ad anim Lorem duis sint eiusmod. Labore ut ea duis dolor. Incididunt consectetur proident qui occaecat incididunt do nisi Lorem. Tempor do laborum elit laboris excepteur eiusmod do. Eiusmod nisi excepteur ut amet pariatur adipisicing Lorem.&lt;/p&gt;&#xA;&lt;p&gt;Occaecat nulla excepteur dolore excepteur duis eiusmod ullamco officia anim in voluptate ea occaecat officia. Cillum sint esse velit ea officia minim fugiat. Elit ea esse id aliquip pariatur cupidatat id duis minim incididunt ea ea. Anim ut duis sunt nisi. Culpa cillum sit voluptate voluptate eiusmod dolor. Enim nisi Lorem ipsum irure est excepteur voluptate eu in enim nisi. Nostrud ipsum Lorem anim sint labore consequat do.&lt;/p&gt;</description>
+				<title>Privacy</title>
+				<link>http://localhost:1313/privacy/</link>
+				<pubDate>Thu, 17 Dec 2026 19:17:26 +0100</pubDate>
+				<guid>http://localhost:1313/privacy/</guid>
+				<description>&lt;h2 id=&#34;over-het-belang-van-privacy&#34;&gt;Over het belang van privacy&lt;/h2&gt;&#xA;&lt;p class=&#34;quote&#34;&gt;&#xA;Tech companies spy on you for the same reason your dog licks his balls &amp;mdash; because they can, and no one stops them.&#xA;&lt;span&gt;&amp;mdash; Cory Doctorow&lt;/span&gt;&lt;/p&gt;&#xA;&lt;p&gt;Waar het veel mensen niks lijkt te boeien dat hun hele hebben en houden steeds gedetailleerder in kaart wordt gebracht, ben ik van mening dat online privacy belangrijk voor me is.&lt;/p&gt;&#xA;&lt;p&gt;Om mijn privacy te beschermen neem ik maatregelen om me zoveel mogelijk onder de radar van Big Tech en aanverwant tinnef — de spammers, scammers, phishers, scrapers, trackers en finger printers — te bewegen.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

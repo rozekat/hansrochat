@@ -1,0 +1,45 @@
+{{ $bg := resources.Get "img/bg.jpg" }}
+{{ $logo := resources.Get "img/logo.png" }}
+{{ $f := "" }}
+{{ if .Params.background_image }}
+  {{ $f = printf "img/%s" .Params.background_image }}
+  {{ $bg = resources.Get $f }}
+{{ end }}
+
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+  <head>
+    {{ partial "head.html" . }}
+  </head>
+
+  <body style="background-image:url({{ $bg.Permalink  }});">
+    
+    <div id="grid">
+      <div id="main">
+        <a id="logo" title="" href="/">
+          <img alt="home to the pink meow" src="{{ $logo.Permalink  }}">
+        </a>  
+        <div id="content">
+
+          {{ block "header" . }}
+          <header>
+            {{ partial "header.html" . }}
+          </header>
+          {{ end }}
+          {{ block "main" . }}
+            <main>
+            </main>
+          {{ end }}
+
+        </div>
+
+          {{ block "footer" . }}
+            <footer>
+              {{ partial "footer.html" . }}
+            </footer>
+          {{ end }}
+
+      </div>
+
+  </body>
+</html>
