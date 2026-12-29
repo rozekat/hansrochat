@@ -41,7 +41,7 @@ Tegenwoordig gebruik ik liever [Hugo](https://gohugo.io/ "The world’s fastest 
 - Hugo is razendsnel en veelzijdig qua functionaliteiten. 
 - Het framework heeft bovendien geen al te steile leercurve; zo heeft de syntax van de templating engine wel wat weg van Twig. Je kan er vrij snel mee uit de voeten.
 - Een statische website is *lean and mean*.
-- En best handig: aan een statische website die bestaat uit een verzameling HTML-bestanden, CSS plus wellicht een vleugje javascript valt niet zoveel te slopen. Minder kopzorgen over kwetsbaarheden en risico's van een hack dus. Als de webserver goed is geconfigureerd tenminste ...
+- En best handig: aan een statische website die bestaat uit een verzameling HTML-bestanden, CSS plus wellicht een vleugje javascript valt niet zoveel te slopen. Minder kopzorgen over kwetsbaarheden en problemen met ongenode gasten. Als de webserver goed is geconfigureerd tenminste ...
 
 ## Skills en ervaring
 
