@@ -1,4 +1,4 @@
-baseURL = 'https://rozekat.github.io/hansrochat/' #https://hansrochat.nl'
+baseURL = '' #https://hansrochat.nl'
 locale = 'en-us'
 title = 'hans rochat'
 sectionPagesMenu = 'footer'
