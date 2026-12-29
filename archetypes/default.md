@@ -2,14 +2,17 @@
 date = '{{ .Date }}'
 draft = false
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
+description = ''
+parent = ''
+weight = ''
 [params]
   featured_image = ''
-  background_image = ''
+  background_image = 'bg-404.jpg'
   [seo]
-    title = '' #custom title (optional)
-    description = '' # ustom description (recommended)
-    canonical = '' #custom canonical URL (optional)
-    robots = 'noindex' #custom robot tags (optional)
+    title = ''
+    description = ''
+    canonical = ''
+    robots = 'noindex'
   [author]
     name = ''
 +++

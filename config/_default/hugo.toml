@@ -1,0 +1,8 @@
+baseURL = '/' #https://hansrochat.nl'
+locale = 'en-us'
+title = 'hans rochat'
+sectionPagesMenu = 'footer'
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'

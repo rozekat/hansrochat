@@ -1,0 +1,25 @@
+[menus]
+
+[[menus.main]]
+  name = "Privacy"
+  url = "/privacy/"
+  title= "Een paar woorden over privacy"
+  weight = 30
+
+[[menus.main]]
+  name = "CV"
+  url = "/cv/"
+  title = "Bekijk mijn skills en ervaring met tech"
+  weight = 20
+
+[[menus.main]]
+  name = "Roze kat"
+  url = "https://rozekat.nl"
+  title = "Check de rozekat.nl website voor m'n grafische werk"
+  weight = 100
+
+  [menus.main.params]
+    class = "ext-link"
+    rel = "external"
+    target = "_blank"
+    title = "Check de rozekat.nl website"

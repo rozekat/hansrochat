@@ -1,0 +1,95 @@
+/**
+* Components
+* --------------------------------------------------------------------------- 
+* 
+**/
+
+/* ===== Header menu ===== */
+
+header {
+
+	display: block;
+	text-align: center;
+	margin: $double-whitespace 0 0 0;
+	width: 100%;
+
+	ul {
+
+		&#mnu-main {
+
+			display: block;
+			margin: 0;
+
+			li {
+
+				display: inline-block;
+				margin: 0 $half-whitespace;
+
+				a {
+
+					// @include border-radius( $half-whitespace );
+
+					@extend %button;
+
+					background-color: black;
+					color: white;
+					font-size: 1.25 * $default-font;
+					padding: $half-whitespace $default-whitespace;
+					text-decoration: none;
+
+					&:hover {
+
+						background-color: $pink;
+
+					}
+
+				}
+
+			}
+
+		}
+
+	}
+
+}
+
+/* ===== Footer menu ===== */
+
+footer {
+
+	ul {
+
+		&#mnu-main {
+
+			margin: 0;
+
+			li {
+
+				display: inline-block;
+
+				a {
+
+					@include nullbeta-text-shadow( white, 1 );
+					display: block;
+					font-size: 1.25rem;
+					font-weight: 800;
+					margin: 0 $half-whitespace;
+					padding: $half-whitespace;
+					text-decoration: none;
+
+					&:hover {
+
+						@include nullbeta-text-shadow( black, 1 );
+						color: white;
+
+					}
+
+				}
+
+			}
+
+		}
+
+	}
+
+}

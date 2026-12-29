@@ -1,3 +1,9 @@
+/**
+* SCSS Grid
+* --------------------------------------------------------------------------- 
+* 
+**/
+
 #grid {
 
 	align-items: center;
@@ -9,6 +15,7 @@
 	justify-items: center;
 
 }
+
 
 #main {
 	
@@ -29,6 +36,8 @@
 #logo {
 
 	@include nullbeta-border-radius( 50% );
+	@include nullbeta-transition( all, .25s );
+	
 	background-color: black;
 	border: 1rem solid black;
 	align-self: center;
@@ -62,6 +71,7 @@
 	}
 
 }
+
 
 #content {
 
@@ -146,38 +156,6 @@
 		p {
 
 			text-align: left;
-
-		}
-
-	}
-
-}
-
-#mnu-footer {
-
-	margin: 0;
-
-	li {
-
-		display: inline-block;
-
-		a {
-
-			@include nullbeta-text-shadow( white, 1 );
-			display: block;
-			font-size: 1.25rem;
-			font-weight: 800;
-			margin: 0 $half-whitespace;
-			padding: $half-whitespace;
-			text-decoration: none;
-
-			&:hover {
-
-				@include nullbeta-text-shadow( $pink, 1 );
-				color: white;
-
-
-			}
 
 		}
 

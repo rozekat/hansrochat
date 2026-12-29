@@ -1,9 +1,18 @@
 {{ $style := resources.Get "css/style.css" | resources.Minify | resources.Fingerprint }}
+{{ $favico := resources.Get "img/favicon.ico" }}
+
+{{ $site_title := .Site.Title }}
+{{ $page_title := "" }}
+{{ $separator := " —— ᓚᘏᗢ —— " }}
+{{ with .Title }}
+	{{ $page_title = . }}
+	{{ $page_title = fmt.Printf "%s%s " $page_title $separator }}
+{{ end }}
 
 <head>
 	<meta charset="UTF-8">
-    <title>hansrochat.nl</title>
-	<link rel="shortcut icon" href="/assets/img/ico/favicon.ico" type="image/x-icon">
+    <title>{{ strings.ToLower $page_title }}{{ $site_title }}</title>
+	<link rel="shortcut icon" href="{{ $favico.Permalink }}" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, nocache">
 	<link rel="stylesheet" href="{{ $style.Permalink }}" type="text/css" media="all">

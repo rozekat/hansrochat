@@ -19,13 +19,15 @@
         <a id="logo" title="" href="/">
           <img alt="home to the pink meow" src="{{ $logo.Permalink  }}">
         </a>  
-        <div id="content">
 
-          {{ block "header" . }}
+        {{ block "header" . }}
           <header>
             {{ partial "header.html" . }}
           </header>
-          {{ end }}
+        {{ end }}
+
+        <div id="content">
+
           {{ block "main" . }}
             <main>
             </main>
@@ -33,11 +35,11 @@
 
         </div>
 
-          {{ block "footer" . }}
-            <footer>
-              {{ partial "footer.html" . }}
-            </footer>
-          {{ end }}
+        {{ block "footer" . }}
+          <footer>
+            {{ partial "footer.html" . }}
+          </footer>
+        {{ end }}
 
       </div>
 

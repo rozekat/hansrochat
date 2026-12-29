@@ -9,31 +9,6 @@ Author:			>/dev/null
 /**
  * SCSS Variables
  * --------------------------------------------------------------------------- 
- * - MadimiOne Regular
- * - Montserrat
- * - Montserrat Medium
-**/
-@font-face {
-  font-family: "MadimiOne Regular";
-  src: local("MadimiOne Regular"), url("/fonts/MadimiOne-Regular.ttf") format("truetype");
-  font-weight: 400, 600;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Montserrat";
-  src: local("Montserrat"), local("Montserrat"), url("/assets/fonts/Montserrat-Regular.woff2") format("woff2"), url("/fonts/Montserrat-Regular.ttf") format("truetype");
-  font-weight: 400, 600;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Montserrat Medium";
-  src: local("Montserrat Medium"), local("Montserrat Medium"), url("/fonts/Montserrat-Medium.woff2") format("woff2"), url("/fonts/Montserrat-Medium.ttf") format("truetype");
-  font-weight: 400, 600;
-  font-style: normal;
-}
-/**
- * SCSS Variables
- * --------------------------------------------------------------------------- 
  * - default
  * - breakpoints
  * - colors
@@ -88,7 +63,7 @@ Author:			>/dev/null
 * --------------------------------------------------------------------------- 
 **/
 /* Make a link look like a button */
-.button {
+header ul#mnu-main li a, .button {
   background-color: #555;
   border: none;
   color: white;
@@ -108,7 +83,7 @@ Author:			>/dev/null
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
 }
-.button:hover {
+header ul#mnu-main li a:hover, .button:hover {
   background-color: black;
   color: white;
   cursor: pointer;
@@ -118,7 +93,7 @@ Author:			>/dev/null
   -ms-border-radius: 0.25rem;
   border-radius: 0.25rem;
 }
-.button:focus, .button:visited {
+header ul#mnu-main li a:focus, .button:focus, header ul#mnu-main li a:visited, .button:visited {
   color: white;
   text-decoration: none;
 }
@@ -126,20 +101,20 @@ Author:			>/dev/null
 /* Default styling for a "real" <button> */
 /* Button:hover effects */
 table {
+  background-color: white;
   border-collapse: collapse;
-  font-size: 1rem;
 }
 table thead th {
-  background-color: #fbfbfb !important;
-  border: 1px solid #eee !important;
-  font-weight: normal !important;
+  background-color: #fbfbfb;
+  border: 1px solid #eee;
+  font-weight: normal;
 }
 table td {
-  border: 1px solid #eee !important;
-  line-height: 175%;
+  border: 1px solid #eee;
+  line-height: 125%;
   min-width: 50%;
   vertical-align: top;
-  padding: 1rem !important;
+  padding: 1rem;
 }
 table td:nth-child(2n) {
   max-width: 300px;
@@ -150,21 +125,57 @@ table td h3 {
   font-size: 1.25rem;
 }
 table td img {
-  height: auto !important;
-  margin: auto !important;
+  height: auto;
+  margin: auto;
   max-width: 100%;
 }
 
-ol li, ul li, p, h1,
+p, h1,
 h2,
 h3,
 h4,
 h5,
-h6 {
+h6, ol li,
+ul li {
   -ms-word-wrap: break-word;
   word-wrap: break-word;
 }
 
+/**
+ * Project fonts
+ * --------------------------------------------------------------------------- 
+ * Fonts used in the project are defined here. Reference them in the 
+ * variables SCSS file.
+ * 
+ * - MadimiOne Regular
+ * - Montserrat
+ * - Montserrat Medium
+ * 
+**/
+@font-face {
+  font-family: "MadimiOne Regular";
+  src: local("MadimiOne Regular"), url("/fonts/MadimiOne-Regular.ttf") format("truetype");
+  font-weight: 400, 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: local("Montserrat"), local("Montserrat"), url("/assets/fonts/Montserrat-Regular.woff2") format("woff2"), url("/fonts/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400, 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Montserrat Medium";
+  src: local("Montserrat Medium"), local("Montserrat Medium"), url("/fonts/Montserrat-Medium.woff2") format("woff2"), url("/fonts/Montserrat-Medium.ttf") format("truetype");
+  font-weight: 400, 600;
+  font-style: normal;
+}
+/**
+* Typography
+* --------------------------------------------------------------------------- 
+* Typographical styles -- font characteristics (family, size, white space)
+* go here.
+**/
 h1 {
   font-family: "Montserrat Medium", sans-serif;
   font-size: 2rem;
@@ -189,12 +200,19 @@ h6 {
   font-weight: 600;
 }
 
-p,
-ul {
-  font-size: 16px;
+p {
+  font-size: "Montserrat", sans-serif;
   line-height: 150%;
 }
 
+ol,
+ul {
+  font-size: 12px;
+  line-height: 150%;
+  list-style-type: square;
+  margin: 1rem 0;
+  padding: 0 0 0 1rem;
+}
 @media only screen and (max-width: 575px) {
   h1 {
     font-size: 1.5rem;
@@ -209,7 +227,7 @@ ul {
 **/
 /* ===== HTML =====*/
 html {
-  font-size: 16px;
+  font-size: 12px;
 }
 html * {
   position: relative;
@@ -231,32 +249,16 @@ body {
   color: #555;
 }
 
-body.custom-background {
-  background-size: cover !important;
-}
-
-body.custom-background {
-  background-size: cover !important;
-}
-
 /* ===== Links ===== */
 a {
   color: black;
   text-decoration: underline;
 }
 a:hover {
-  color: #ac3b61;
+  color: #db4492;
 }
 a:hover:after {
   color: inherit;
-}
-a.ext-link:after {
-  content: "↳";
-  display: inline-block;
-  font-size: 0.85rem;
-  line-height: 150%;
-  margin-left: 0.25rem;
-  padding: 0 0.125rem;
 }
 
 *:focus {
@@ -272,25 +274,6 @@ a.ext-link:after {
 p {
   line-height: 150%;
 }
-p.positive-highlight {
-  background: #c5df9b;
-  border: 1px dotted #739900;
-  color: black;
-  font-style: italic;
-  font-weight: 800;
-  padding: 1rem;
-}
-p.footnote {
-  font-size: 12.8px;
-}
-p.footnote:before {
-  background: #555;
-  content: "";
-  display: block;
-  height: 1px;
-  margin: 2rem 0 0.5rem 0;
-  width: 150px;
-}
 
 .text-start {
   text-align: left;
@@ -304,6 +287,20 @@ hr {
   margin: 2rem 0;
 }
 
+/* ===== Images ===== */
+figure {
+  margin: 1rem 0;
+}
+figure img {
+  -webkit-border-radius: 0.5rem;
+  -moz-border-radius: 0.5rem;
+  -ms-border-radius: 0.5rem;
+  border-radius: 0.5rem;
+}
+figure figcaption {
+  text-align: center;
+}
+
 /* ===== Tables ===== */
 table {
   width: 100%;
@@ -311,13 +308,29 @@ table {
   border-spacing: 0;
   table-layout: fixed;
 }
+table tr th {
+  background-color: #555;
+  color: white;
+  padding: 0.5rem;
+}
+table tr th,
+table tr td {
+  font-size: 125%;
+  line-height: 150%;
+}
+
 /* ===== Blockquotes and quotes ===== */
 blockquote {
+  -webkit-border-radius: 0.5rem;
+  -moz-border-radius: 0.5rem;
+  -ms-border-radius: 0.5rem;
+  border-radius: 0.5rem;
   background-color: #fbfbfb;
   border: 1px solid #eee;
   display: inline-block;
+  margin: 0;
+  max-width: 100%;
   padding: 2rem;
-  width: 100%;
 }
 blockquote p {
   margin: 1rem 0;
@@ -329,41 +342,7 @@ blockquote p:last-of-type {
   margin-bottom: 0;
 }
 
-/* ===== Lists ===== */
-ul {
-  list-style-type: square;
-  margin: 0;
-  padding: 0 0 0 1rem;
-}
-/* ===== supportive styles ====== */
-.extra-padding-bottom {
-  padding-bottom: 1rem;
-}
-
-.extra-padding-bottom-double {
-  padding-bottom: 2rem;
-}
-
-.no-padding {
-  padding: 0 !important;
-}
-
-.no-margin {
-  margin: 0 !important;
-}
-
-.no-padding-left {
-  padding-left: 0 !important;
-}
-
-.no-padding-right {
-  padding-right: 0 !important;
-}
-
-.upper {
-  text-transform: uppercase;
-}
-
+/* ===== Form elements ===== */
 /**
  * Media
  * --------------------------------------------------------------------------- */
@@ -404,6 +383,132 @@ span.vimeo object {
   width: 100%;
 }
 
+/**
+* SCSS body customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+body.custom-background {
+  background-size: cover !important;
+}
+
+/**
+* SCSS anchor customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+a.ext-link:after {
+  content: "↳";
+  display: inline-block;
+  font-size: 0.85rem;
+  line-height: 150%;
+  margin-left: 0.25rem;
+  padding: 0 0.125rem;
+}
+
+/**
+* SCSS list customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+/**
+* SCSS paragraph customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+p.positive-highlight {
+  background: #c5df9b;
+  border: 1px dotted #739900;
+  color: black;
+  font-style: italic;
+  font-weight: 800;
+  padding: 1rem;
+}
+p.footnote {
+  font-size: 9.6px;
+}
+p.footnote:before {
+  background: #555;
+  content: "";
+  display: block;
+  height: 1px;
+  margin: 2rem 0 0.5rem 0;
+  width: 150px;
+}
+
+/**
+* SCSS table customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+table.tbl {
+  font-size: 12px;
+  line-height: 150%;
+  margin: 2rem 0;
+}
+table.tbl.no-thead tr th,
+table.tbl.no-thead tr td {
+  background-color: white;
+  color: black;
+  padding: 1rem;
+  text-align: left;
+  vertical-align: top;
+}
+table.tbl.no-thead tr th:nth-of-type(2n+1),
+table.tbl.no-thead tr td:nth-of-type(2n+1) {
+  background-color: #eee;
+  border-color: white;
+  max-width: 30%;
+  width: 30%;
+}
+table.tbl.no-thead tr th:nth-of-type(2n),
+table.tbl.no-thead tr td:nth-of-type(2n) {
+  width: auto;
+}
+/**
+* SCSS supportive styles
+* --------------------------------------------------------------------------- 
+* CSS definitions for project specific .classes and #ids
+* 
+**/
+.extra-padding-bottom {
+  padding-bottom: 1rem;
+}
+
+.extra-padding-bottom-double {
+  padding-bottom: 2rem;
+}
+
+.no-padding {
+  padding: 0 !important;
+}
+
+.no-margin {
+  margin: 0 !important;
+}
+
+.no-padding-left {
+  padding-left: 0 !important;
+}
+
+.no-padding-right {
+  padding-right: 0 !important;
+}
+
+.upper {
+  text-transform: uppercase;
+}
+
+/**
+* SCSS Grid
+* --------------------------------------------------------------------------- 
+* 
+**/
 #grid {
   align-items: center;
   display: grid;
@@ -430,6 +535,10 @@ span.vimeo object {
   -moz-border-radius: 50%;
   -ms-border-radius: 50%;
   border-radius: 50%;
+  -webkit-transition: all ease-in 0.25s;
+  -moz-transition: all ease-in 0.25s;
+  -ms-transition: all ease-in 0.25s;
+  transition: all ease-in 0.25s;
   background-color: black;
   border: 1rem solid black;
   align-self: center;
@@ -479,14 +588,14 @@ span.vimeo object {
   color: black;
 }
 #content p a:hover {
-  color: #ac3b61;
+  color: #db4492;
 }
 #content p.quote {
   -webkit-border-radius: 0.5rem;
   -moz-border-radius: 0.5rem;
   -ms-border-radius: 0.5rem;
   border-radius: 0.5rem;
-  background-color: #ac3b61;
+  background-color: #db4492;
   color: white;
   padding: 2rem;
 }
@@ -513,13 +622,45 @@ span.vimeo object {
   }
 }
 
-#mnu-footer {
+/**
+* Components
+* --------------------------------------------------------------------------- 
+* 
+**/
+/* ===== Header menu ===== */
+header {
+  display: block;
+  text-align: center;
+  margin: 2rem 0 0 0;
+  width: 100%;
+}
+header ul#mnu-main {
+  display: block;
   margin: 0;
 }
-#mnu-footer li {
+header ul#mnu-main li {
+  display: inline-block;
+  margin: 0 0.5rem;
+}
+header ul#mnu-main li a {
+  background-color: black;
+  color: white;
+  font-size: 15px;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+header ul#mnu-main li a:hover {
+  background-color: #db4492;
+}
+
+/* ===== Footer menu ===== */
+footer ul#mnu-main {
+  margin: 0;
+}
+footer ul#mnu-main li {
   display: inline-block;
 }
-#mnu-footer li a {
+footer ul#mnu-main li a {
   text-shadow: 0 0 4px white;
   display: block;
   font-size: 1.25rem;
@@ -528,7 +669,7 @@ span.vimeo object {
   padding: 0.5rem;
   text-decoration: none;
 }
-#mnu-footer li a:hover {
-  text-shadow: 0 0 4px #ac3b61;
+footer ul#mnu-main li a:hover {
+  text-shadow: 0 0 4px black;
   color: white;
 }

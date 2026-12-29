@@ -1,0 +1,54 @@
+/**
+* SCSS supportive styles
+* --------------------------------------------------------------------------- 
+* CSS definitions for project specific .classes and #ids
+* 
+**/
+
+.extra-padding-bottom {
+
+	padding-bottom: $default-whitespace;
+
+}
+
+.extra-padding-bottom-double {
+
+	padding-bottom: $double-whitespace;
+
+}
+
+.no-padding {	   
+
+   padding: 0!important;	   
+
+}	
+
+.no-margin {	   
+
+   margin: 0!important;	   
+
+}	
+
+.no-padding-left {
+
+	padding-left: 0!important; 
+
+}
+
+.no-padding-right {
+	
+	padding-right: 0!important; 
+
+}
+
+.upper {
+	
+	text-transform: uppercase;
+	
+}
+
+.button {
+	
+	@extend %button;
+	
+}

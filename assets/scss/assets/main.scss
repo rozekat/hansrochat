@@ -1,12 +1,26 @@
-@import "common/meta-info";
+// - Meta
+@import "meta/meta-info";
 
-// - Global stuff
-@import "common/fonts";
-@import "common/variables";
-@import "common/mixins";
-@import "common/placeholders";
-@import "common/typography";
+// - Skeleton
+@import "skeleton/variables";
+@import "skeleton/mixins";
+@import "skeleton/placeholders";
+
+// - Type
+@import "typography/fonts";
+@import "typography/typography";
+
+// - Global
 @import "common/global";
+
+// - Customization
+@import "customization/body";
+@import "customization/links";
+@import "customization/lists";
+@import "customization/paragraphs";
+@import "customization/tables";
+@import "customization/support-styles";
 
 // - Layouts
 @import "layouts/grid";
+@import "layouts/components";

@@ -1,15 +1,1 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>http://localhost:55140/posts/hoi/</loc>
-    <lastmod>2026-12-18T10:32:33+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:55140/posts/</loc>
-    <lastmod>2026-12-18T10:32:33+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:55140/categories/</loc>
-  </url><url>
-    <loc>http://localhost:55140/tags/</loc>
-  </url>
-</urlset>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url><loc>/404.html</loc><lastmod>2026-12-28T19:14:01+01:00</lastmod></url><url><loc>/cv/</loc><lastmod>2026-12-28T11:34:24+01:00</lastmod></url><url><loc>/</loc><lastmod>2026-12-17T19:18:49+01:00</lastmod></url><url><loc>/privacy/</loc><lastmod>2026-12-17T19:17:26+01:00</lastmod></url><url><loc>/categories/</loc></url><url><loc>/tags/</loc></url></urlset>

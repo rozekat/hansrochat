@@ -1,0 +1,16 @@
+/**
+* SCSS body customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+
+body {
+	
+	&.custom-background {
+		
+		background-size: cover!important;
+		
+	}
+
+}

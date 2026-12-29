@@ -1,0 +1,4 @@
+[security]
+# allowContent = ['! ^text/html$', '! ^text/org$']
+allowContent = ['.*']
+ignoreLogs = ['warning-goldmark-raw-html']

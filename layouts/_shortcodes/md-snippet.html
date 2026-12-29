@@ -1,0 +1,7 @@
+{{ if .Get "path" }}
+  {{ $path := .Get "path" }}
+  {{ $u := urls.Parse $path }}
+  {{ with .Page.Resources.Get $u.Path }}
+    {{ .Content }}
+  {{ end }}
+{{ end }}

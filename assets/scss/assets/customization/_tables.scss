@@ -1,0 +1,57 @@
+/**
+* SCSS table customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+
+table {
+
+	&.tbl {
+
+		font-size: $default-font;
+		line-height: 150%;
+		margin: $double-whitespace 0;
+		
+		&.no-thead {
+
+			tr {
+				
+				th,
+				td {
+
+					background-color: white;
+					color: black;
+					padding: $default-whitespace;
+					text-align: left;
+					vertical-align: top;
+
+					&:nth-of-type(2n+1) {
+
+						background-color: $grey-light;
+						border-color: white;
+						max-width: 30%;
+						width: 30%;
+
+					}
+
+					&:nth-of-type(2n) {
+
+						width: auto;
+
+					}
+								
+				}
+
+				td {
+
+				}
+
+				
+			}
+
+		}
+
+	}
+
+}

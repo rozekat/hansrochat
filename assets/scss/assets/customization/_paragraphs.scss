@@ -1,0 +1,38 @@
+/**
+* SCSS paragraph customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+
+p {
+	
+	&.positive-highlight {
+
+		background: lighten( $green-light, 10% );
+		border: 1px dotted $green-dark;
+		color: black;
+		font-style: italic;
+		font-weight: 800;
+		padding: $default-whitespace;
+
+	}
+
+	&.footnote {
+
+		font-size: $small-font;
+
+		&:before {
+
+			background: $grey-dark;
+			content: '';
+			display: block;
+			height: 1px;
+			margin: $double-whitespace 0 $half-whitespace 0;
+			width: 150px;
+
+		}
+
+	}
+
+}

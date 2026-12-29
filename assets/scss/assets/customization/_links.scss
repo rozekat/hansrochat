@@ -1,0 +1,25 @@
+/**
+* SCSS anchor customizations
+* --------------------------------------------------------------------------- 
+* Specific CSS for .classes and #ids
+* 
+**/
+
+a {
+
+	&.ext-link {
+
+		&:after {
+
+			content: '\21B3';
+			display: inline-block;
+			font-size: .85rem;
+			line-height: 150%;
+			margin-left: .25rem;
+			padding: 0 .125rem;
+
+		}
+
+	}
+
+}
