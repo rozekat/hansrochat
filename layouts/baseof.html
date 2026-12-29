@@ -12,12 +12,12 @@
     {{ partial "head.html" . }}
   </head>
 
-  <body style="background-image:url({{ $bg.Permalink  }});">
+  <body style="background-image:url({{ $bg.RelPermalink -}});">
     
     <div id="grid">
       <div id="main">
         <a id="logo" title="" href="/">
-          <img alt="home to the pink meow" src="{{ $logo.Permalink  }}">
+          <img alt="home to the pink meow" src="{{ $logo.Permalink -}}">
         </a>  
 
         {{ block "header" . }}

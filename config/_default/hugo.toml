@@ -1,5 +1,5 @@
 baseURL = 'https://hansrochat.nl'
-locale = 'en-us'
+locale = 'nl-nl'
 title = 'hans rochat'
 sectionPagesMenu = 'footer'
 
