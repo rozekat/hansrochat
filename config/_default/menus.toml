@@ -1,14 +1,14 @@
 [menus]
 
 [[menus.main]]
-  name = "Privacy"
-  url = "/privacy/"
+  name = "Over online privacy"
+  url = "/over-privacy/"
   title= "Een paar woorden over privacy"
   weight = 30
 
 [[menus.main]]
-  name = "CV"
-  url = "/cv/"
+  name = "Werk"
+  url = "/werk/"
   title = "Bekijk mijn skills en ervaring met tech"
   weight = 20
 
